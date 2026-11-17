@@ -21,9 +21,9 @@
       <a href="https://github.com/FuzzyLaDuzzy/jobradar"><img src="https://fuzzyladuzzy.github.io/porfolio/projects/jobradar-poster.jpg" alt="JobRadar"></a>
     </td>
     <td>
-      <b>An open-source job finder for Portugal.</b> It reads 30+ job boards and company careers sites at once, keeps the junior jobs and internships in your area and scores each one against your profile. Optional AI (Gemini or Claude) explains the score and drafts the application.
+      <b>An open-source job finder for Portugal.</b> It reads 30+ job boards and company careers sites at once, keeps the jobs that fit your area, the roles you're after and your level (from internships to senior and lead) and scores each one against your profile. Optional AI (Gemini or Claude) explains the score and drafts the application.
       <br><br>
-      ✅ 221 automated tests&nbsp;&nbsp;·&nbsp;&nbsp;💻 Windows, macOS, Linux and Android&nbsp;&nbsp;·&nbsp;&nbsp;⚡ ~19 s per search
+      ✅ 254 automated tests&nbsp;&nbsp;·&nbsp;&nbsp;💻 Windows, macOS, Linux and Android&nbsp;&nbsp;·&nbsp;&nbsp;⚡ ~19 s per search
       <br><br>
       <code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Vue 3</code> <code>Android</code> <code>GitHub Actions</code>
       <br><br>
@@ -33,9 +33,25 @@
   </tr>
 </table>
 
-## 🎓 Now · MSc thesis
+## 🎓 Featured · dqvouch, from my MSc thesis
 
-A Python framework in which a large language model proposes data quality checks from the context of each table. Deterministic validators test every proposal against the schema and the real data before it becomes SQL, and a human expert decides what is kept.
+<table>
+  <tr>
+    <td width="40%">
+      <a href="https://github.com/FuzzyLaDuzzy/dqvouch"><img src="https://fuzzyladuzzy.github.io/porfolio/projects/dqvouch-poster.jpg" alt="dqvouch"></a>
+    </td>
+    <td>
+      <b>An LLM proposes data quality tests, code validates them, you vouch for them.</b> A language model (Gemini, or a local model through Ollama) proposes tests from what a data pipeline already says about each table: its schema, column comments, the SQL that builds it and its lineage. The model never writes SQL: validators check every proposal against the schema and the real data, and a person confirms each test before read-only queries run on PostgreSQL or ClickHouse.
+      <br><br>
+      📈 Found 67% of a real pipeline's engineer-written tests&nbsp;&nbsp;·&nbsp;&nbsp;✅ 224 automated tests&nbsp;&nbsp;·&nbsp;&nbsp;🔁 Schedules and alerts
+      <br><br>
+      <code>Python</code> <code>FastAPI</code> <code>Vue 3</code> <code>LLMs</code> <code>PostgreSQL</code> <code>ClickHouse</code>
+      <br><br>
+      <a href="https://github.com/FuzzyLaDuzzy/dqvouch/releases/latest"><img src="https://img.shields.io/github/v/release/FuzzyLaDuzzy/dqvouch?style=flat-square&label=release&color=2ea44f" alt="Release"></a>
+      <a href="https://github.com/FuzzyLaDuzzy/dqvouch"><img src="https://img.shields.io/badge/code-dqvouch-24292f?style=flat-square&logo=github" alt="Code"></a>
+    </td>
+  </tr>
+</table>
 
 ## 📂 More projects
 
