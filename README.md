@@ -23,7 +23,7 @@
     <td>
       <b>An open-source job finder for Portugal.</b> It reads 30+ job boards and company careers sites at once, keeps the jobs that fit your area, the roles you're after and your level (from internships to senior and lead) and scores each one against your profile. Optional AI (Gemini or Claude) explains the score and drafts the application.
       <br><br>
-      ✅ 254 automated tests&nbsp;&nbsp;·&nbsp;&nbsp;💻 Windows, macOS, Linux and Android&nbsp;&nbsp;·&nbsp;&nbsp;⚡ ~19 s per search
+      ✅ 350+ automated tests&nbsp;&nbsp;·&nbsp;&nbsp;💻 Windows, macOS, Linux and Android&nbsp;&nbsp;·&nbsp;&nbsp;⚡ ~19 s per search
       <br><br>
       <code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Vue 3</code> <code>Android</code> <code>GitHub Actions</code>
       <br><br>
@@ -43,7 +43,7 @@
     <td>
       <b>An LLM proposes data quality tests, code validates them, you vouch for them.</b> A language model (Gemini, or a local model through Ollama) proposes tests from what a data pipeline already says about each table: its schema, column comments, the SQL that builds it and its lineage. The model never writes SQL: validators check every proposal against the schema and the real data, and a person confirms each test before read-only queries run on PostgreSQL or ClickHouse.
       <br><br>
-      📈 Found 67% of a real pipeline's engineer-written tests&nbsp;&nbsp;·&nbsp;&nbsp;✅ 224 automated tests&nbsp;&nbsp;·&nbsp;&nbsp;🔁 Schedules and alerts
+      📈 Found 67% of a real pipeline's engineer-written tests&nbsp;&nbsp;·&nbsp;&nbsp;✅ 290+ automated tests&nbsp;&nbsp;·&nbsp;&nbsp;🔁 Schedules and alerts
       <br><br>
       <code>Python</code> <code>FastAPI</code> <code>Vue 3</code> <code>LLMs</code> <code>PostgreSQL</code> <code>ClickHouse</code>
       <br><br>
