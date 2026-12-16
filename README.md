@@ -1,14 +1,14 @@
-<a href="https://fuzzyladuzzy.github.io/porfolio/">
+<a href="https://porfolio-ace1.vercel.app/">
   <img src="header.svg" alt="Flávio Silva · Software Engineer · Braga" width="100%">
 </a>
 
 <h3 align="center">Software engineer from Braga, finishing an MSc at the University of Minho.<br>I like building things end to end and shipping them — tests, CI and installers included.</h3>
 
 <p align="center">
-  <a href="https://fuzzyladuzzy.github.io/porfolio/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://porfolio-ace1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/fl%C3%A1vio-alex-silva/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:silvaflavio820@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://fuzzyladuzzy.github.io/porfolio/cv.pdf"><img src="https://img.shields.io/badge/CV-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"></a>
+  <a href="https://porfolio-ace1.vercel.app/cv.pdf"><img src="https://img.shields.io/badge/CV-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"></a>
 </p>
 
 ---
@@ -18,7 +18,7 @@
 <table>
   <tr>
     <td width="40%">
-      <a href="https://github.com/FuzzyLaDuzzy/jobradar"><img src="https://fuzzyladuzzy.github.io/porfolio/projects/jobradar-poster.jpg" alt="JobRadar"></a>
+      <a href="https://github.com/FuzzyLaDuzzy/jobradar"><img src="https://porfolio-ace1.vercel.app/projects/jobradar-poster.jpg" alt="JobRadar"></a>
     </td>
     <td>
       <b>An open-source job finder for Portugal.</b> It reads 30+ job boards and company careers sites at once, keeps the jobs that fit your area, the roles you're after and your level (from internships to senior and lead) and scores each one against your profile. Optional AI (Gemini or Claude) explains the score and drafts the application.
@@ -28,6 +28,7 @@
       <code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Vue 3</code> <code>Android</code> <code>GitHub Actions</code>
       <br><br>
       <a href="https://github.com/FuzzyLaDuzzy/jobradar/releases/latest"><img src="https://img.shields.io/github/v/release/FuzzyLaDuzzy/jobradar?style=flat-square&label=download&color=2ea44f" alt="Download"></a>
+      <a href="https://porfolio-ace1.vercel.app/jobradar-demo/"><img src="https://img.shields.io/badge/try_it-live-7546f0?style=flat-square" alt="Try it live"></a>
       <a href="https://github.com/FuzzyLaDuzzy/jobradar"><img src="https://img.shields.io/badge/code-jobradar-24292f?style=flat-square&logo=github" alt="Code"></a>
     </td>
   </tr>
@@ -38,7 +39,7 @@
 <table>
   <tr>
     <td width="40%">
-      <a href="https://github.com/FuzzyLaDuzzy/dqvouch"><img src="https://fuzzyladuzzy.github.io/porfolio/projects/dqvouch-poster.jpg" alt="dqvouch"></a>
+      <a href="https://github.com/FuzzyLaDuzzy/dqvouch"><img src="https://porfolio-ace1.vercel.app/projects/dqvouch-poster.jpg" alt="dqvouch"></a>
     </td>
     <td>
       <b>An LLM proposes data quality tests, code validates them, you vouch for them.</b> A language model (Gemini, or a local model through Ollama) proposes tests from what a data pipeline already says about each table: its schema, column comments, the SQL that builds it and its lineage. The model never writes SQL: validators check every proposal against the schema and the real data, and a person confirms each test before read-only queries run on PostgreSQL or ClickHouse.
@@ -48,6 +49,7 @@
       <code>Python</code> <code>FastAPI</code> <code>Vue 3</code> <code>LLMs</code> <code>PostgreSQL</code> <code>ClickHouse</code>
       <br><br>
       <a href="https://github.com/FuzzyLaDuzzy/dqvouch/releases/latest"><img src="https://img.shields.io/github/v/release/FuzzyLaDuzzy/dqvouch?style=flat-square&label=release&color=2ea44f" alt="Release"></a>
+      <a href="https://porfolio-ace1.vercel.app/dqvouch-demo/"><img src="https://img.shields.io/badge/try_it-live-7546f0?style=flat-square" alt="Try it live"></a>
       <a href="https://github.com/FuzzyLaDuzzy/dqvouch"><img src="https://img.shields.io/badge/code-dqvouch-24292f?style=flat-square&logo=github" alt="Code"></a>
     </td>
   </tr>
